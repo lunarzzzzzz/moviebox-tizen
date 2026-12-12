@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Web wrapper for MovieboxPro with D-pad navigation",
   "packageType": "mods",
-  "appName": "MovieBoxPro",
-  "websiteURL": "https://movieboxpro.app",
+  "appName": "Sky",
+  "websiteURL": "https://beta.cno.to/",
   "main": "userScript.js",
   "author": "",
   "license": "MIT"
